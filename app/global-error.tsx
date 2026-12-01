@@ -54,7 +54,7 @@ export default function GlobalError({
             Reintentar
           </button>
           {error.digest ? (
-            <p style={{ marginTop: 16, fontSize: 14, color: '#56696b' }}>Referencia: {error.digest}</p>
+            <p style={{ marginTop: 16, fontSize: 16, color: '#56696b' }}>Referencia: {error.digest}</p>
           ) : null}
         </div>
       </body>

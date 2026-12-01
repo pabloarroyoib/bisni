@@ -12,6 +12,7 @@ import { RiskAccordion } from '@/components/risk-accordion'
 import { NewsletterForm } from '@/components/newsletter-form'
 import { Reveal, Stagger, StaggerItem } from '@/components/reveal'
 import { SiteHeader } from '@/components/site-header'
+import { SOCIAL_ICONS, SOCIAL_LABELS } from '@/components/social-icons'
 import { CONTACT_SUBJECT } from '@/lib/email'
 import type { BlogPost } from '@/lib/blog'
 import type { ContactIcon, HomeContent } from '@/lib/home-content'
@@ -174,6 +175,29 @@ export function HomePage({ content, posts, background, contactBackground, footer
                 </div>
               )
             })}
+
+            {/* Las redes salen de `nav.socials`, la misma fuente que el navbar y
+                el pie: acá solo se repiten las siluetas, sin lista propia. */}
+            {content.navSocials.length > 0 ? (
+              <ul className="contact-socials" aria-label="Redes sociales de GROU Asesores">
+                {content.navSocials.map(({ network, href }, index) => {
+                  const Icon = SOCIAL_ICONS[network]
+
+                  return (
+                    <li key={`${index}-${network}`}>
+                      <a
+                        href={href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${SOCIAL_LABELS[network]} de GROU Asesores`}
+                      >
+                        <Icon />
+                      </a>
+                    </li>
+                  )
+                })}
+              </ul>
+            ) : null}
           </div>
         </Reveal>
 

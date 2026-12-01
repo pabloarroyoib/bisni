@@ -120,7 +120,7 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
 @keyframes contour-far { from { transform:translate3d(0,0,0); } to { transform:translate3d(44px,-20px,0); } }
 .section { padding:var(--section-y) 9vw; }.section-heading { display:flex; justify-content:space-between; align-items:end; margin-bottom:55px; }.section-kicker { margin-bottom:18px; }.section-heading h2 { font-size:clamp(38px,4.6vw,62px); line-height:1.04; }.section-intro { width:280px; color:var(--muted); line-height:1.7; font-size:var(--fs-body); margin-bottom:6px; }.services { }.post-card-cta { font-size:var(--fs-small);font-weight:700;display:flex;align-items:center;gap:8px;transition:color .15s; }
 /* Tinte semitransparente: mantiene el ritmo de la sección sin tapar la textura. */
-.blog { }.text-link { display:flex;align-items:center;gap:8px;font-size:var(--fs-small);font-weight:700; }.blog-controls { display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;gap:20px; }.search-box { display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:9px 0;width:235px;color:var(--muted); }.search-box svg { width:15px; }.search-box input { border:0;outline:0;background:transparent;font-size:var(--fs-body);width:100%; }.category-filters { display:flex;gap:7px;flex-wrap:wrap; }.category-filters button { border:1px solid var(--line);background:#fff;padding:9px 13px;border-radius:20px;color:var(--muted);font-size:var(--fs-small);transition:border-color .15s,color .15s; }.category-filters button:hover { border-color:var(--teal);color:var(--ink); }.category-filters button.active { background:var(--ink);border-color:var(--ink);color:#fff; }.post-grid { display:grid;grid-template-columns:repeat(4,1fr);gap:18px; }.post-card { cursor:pointer;display:flex;flex-direction:column; }.post-art { height:170px;position:relative;overflow:hidden;display:grid;place-items:center;margin-bottom:18px; }.post-art.cyan { background:var(--color-signal-soft); }.post-art.navy { background:#dbe3ea; }.post-art.lime { background:#e2e7d9; }.post-art.orange { background:#eddcd2; }.post-art-mark { position:relative;z-index:1;width:67px;height:67px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.55);color:var(--ink); }.post-art-mark svg { width:27px; }.post-meta { display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;font-size:var(--fs-micro);color:var(--muted);margin-bottom:12px; }.post-meta span:first-child { color:var(--color-signal-text);text-transform:uppercase;letter-spacing:.1em;font-weight:700; }.post-card h3 { font-size:20px;line-height:1.2;font-weight:600;letter-spacing:-.02em;transition:color .15s;overflow-wrap:anywhere; }.post-card:hover h3 { color:var(--color-signal-text); }.post-card p { color:var(--muted);font-size:var(--fs-small);line-height:1.6;margin:10px 0 17px;overflow-wrap:anywhere; }.post-card-cta { margin-top:auto;align-self:flex-start; }.post-art.has-image { background:#d7e4e3; }.post-cover { position:absolute;inset:0;width:100%;height:100%;object-fit:cover; }.blog-empty { color:var(--muted);font-size:var(--fs-body);line-height:1.7;max-width:420px; }
+.blog { }.text-link { display:flex;align-items:center;gap:8px;font-size:var(--fs-small);font-weight:700; }.blog-controls { display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;gap:20px; }.search-box { display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:9px 0;width:235px;color:var(--muted); }.search-box svg { width:15px; }.search-box input { border:0;outline:0;background:transparent;font-size:var(--fs-body);width:100%; }.category-filters { display:flex;gap:7px;flex-wrap:wrap; }.category-filters button { border:1px solid var(--line);background:#fff;padding:9px 13px;border-radius:20px;color:var(--muted);font-size:var(--fs-small);transition:border-color .15s,color .15s; }.category-filters button:hover { border-color:var(--teal);color:var(--ink); }.category-filters button.active { background:var(--ink);border-color:var(--ink);color:#fff; }.post-grid { display:grid;grid-template-columns:repeat(4,1fr);gap:18px; }.post-card { cursor:pointer;display:flex;flex-direction:column; }.post-art { height:170px;position:relative;overflow:hidden;display:grid;place-items:center;margin-bottom:18px; }.post-art.cyan { background:var(--color-signal-soft); }.post-art.navy { background:#dbe3ea; }.post-art.lime { background:#e2e7d9; }.post-art.orange { background:#eddcd2; }.post-art-mark { position:relative;z-index:1;width:67px;height:67px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.55);color:var(--ink); }.post-art-mark svg { width:27px; }.post-meta { display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;font-size:var(--fs-micro);color:var(--muted);margin-bottom:12px; }.post-meta span:first-child { color:var(--color-signal-text);text-transform:uppercase;letter-spacing:.1em;font-weight:700; }.post-card h3 { font-size:20px;line-height:1.2;font-weight:600;letter-spacing:-.02em;transition:color .15s;overflow-wrap:anywhere; }.post-card:hover h3 { color:var(--color-signal-text); }.post-card p { color:var(--muted);font-size:var(--fs-body);line-height:1.6;margin:10px 0 17px;overflow-wrap:anywhere; }.post-card-cta { margin-top:auto;align-self:flex-start; }.post-art.has-image { background:#d7e4e3; }.post-cover { position:absolute;inset:0;width:100%;height:100%;object-fit:cover; }.blog-empty { color:var(--muted);font-size:var(--fs-body);line-height:1.7;max-width:420px; }
 .contact { background:var(--color-surface-dark);color:#fff;display:grid;grid-template-columns:1fr 1fr;column-gap:14vw;row-gap:0;position:relative;overflow:hidden; }.contact-copy,.contact-details-reveal,.contact-form,.contact-form-reveal { position:relative; z-index:1; }
 /* En escritorio los datos del sitio van debajo del título, en la misma columna,
    y el formulario ocupa la columna derecha en las dos filas. */
@@ -128,11 +128,17 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
 /* El email de la sección de contacto es un enlace: subrayado para que se lea como tal sobre el fondo oscuro. */
 .contact-details a { color:#fff;text-decoration:underline;text-underline-offset:3px;transition:color .15s; }
 .contact-details a:hover { color:var(--color-signal-light); }
+/* Redes en los datos de contacto: las mismas siluetas monocromas del navbar, en el
+   color claro que pide la superficie oscura. Sin subrayado, que no son texto. */
+.contact-socials { display:flex;align-items:center;gap:16px;margin:0;padding:0;list-style:none; }
+.contact-socials a { display:flex;color:#fff;text-decoration:none;transition:color .15s; }
+.contact-socials a:hover { color:var(--color-signal-light); }
+.contact-socials svg { width:16px;height:16px;display:block; }
 .contact-form { align-self:center;display:flex;flex-direction:column;gap:20px; }.form-row { display:grid;grid-template-columns:1fr 1fr;gap:17px; }
 /* Label arriba e input abajo. Sin esto el label queda `display:block` y el input,
    que es inline-block, se acomoda al lado del texto y se superpone con él
    (se veía en "Email corporativo" y en el textarea). */
-.contact-form label { display:flex; flex-direction:column; gap:8px; font-size:var(--fs-small); font-weight:700; color:var(--color-on-dark); }.contact-form input,.contact-form textarea { border:0;border-bottom:1px solid var(--color-on-dark-line);background:transparent;padding:8px 0;color:#fff;outline:0;resize:vertical;font-size:var(--fs-body); }.contact-form input:focus,.contact-form textarea:focus { border-color:var(--color-signal-light); }.contact-form input::placeholder,.contact-form textarea::placeholder { color:var(--color-on-dark-muted); }.contact-form .button { align-self:start;margin-top:4px; }.privacy-note { display:flex;flex-wrap:wrap;align-items:center;gap:7px;color:var(--color-on-dark-muted);font-size:var(--fs-small); }.privacy-note svg { width:12px;color:var(--color-signal-light);flex:none; }
+.contact-form label { display:flex; flex-direction:column; gap:8px; font-size:var(--fs-small); font-weight:700; color:var(--color-on-dark); }.contact-form input,.contact-form textarea { border:0;border-bottom:1px solid var(--color-on-dark-line);background:transparent;padding:8px 0;color:#fff;outline:0;resize:vertical;font-size:var(--fs-body); }.contact-form input:focus,.contact-form textarea:focus { border-color:var(--color-signal-light); }.contact-form input::placeholder,.contact-form textarea::placeholder { color:var(--color-on-dark-muted); }.contact-form .button { align-self:start;margin-top:4px; }.privacy-note { display:flex;flex-wrap:wrap;align-items:center;gap:7px;color:var(--color-on-dark-muted);font-size:var(--fs-body); }.privacy-note svg { width:12px;color:var(--color-signal-light);flex:none; }
 .footer { background:var(--color-surface-deep);color:var(--color-on-dark);padding:58px 9vw 25px; }.footer-main { display:flex;justify-content:space-between;padding-bottom:55px;gap:40px; }.footer-brand { color:#fff; }.footer-main>div:first-child p { color:var(--color-on-dark-muted);font-size:var(--fs-body);line-height:1.6;margin-top:20px; }.footer-links { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:55px; }.footer-links div { display:flex;flex-direction:column;gap:12px; }.footer-group.is-wide { grid-column:span 2; }.footer-group.is-wide .footer-group-links { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto);grid-auto-flow:column;column-gap:24px;row-gap:12px; }.footer-links strong { color:#dce6e4;font-size:var(--fs-micro);text-transform:uppercase;letter-spacing:.13em;margin-bottom:5px; }.footer-links a { font-size:var(--fs-small);transition:color .15s; }.footer-links a:hover { color:#fff; }.footer-bottom { border-top:1px solid #22383d;padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:var(--fs-small);color:var(--color-on-dark-muted); }.socials { display:flex;gap:12px; }.socials a { width:34px;height:34px;border:1px solid var(--color-on-dark-line);border-radius:50%;display:grid;place-items:center;transition:border-color .15s,color .15s; }.socials a:hover { border-color:var(--color-signal-light);color:#fff; }.socials svg { width:14px; }
 .article-lead { color:var(--muted);line-height:1.6;font-size:var(--fs-lead);margin-bottom:24px; }
 .article-page { min-height:100vh; background:#fff; }/* La columna de lectura es de 800px reales: el gutter va fuera del ancho máximo
@@ -154,7 +160,7 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
 .form-honeypot { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
 .field-error { display:block; margin-top:6px; color:#ffc9bd; font-size:var(--fs-small); line-height:1.5; }
 .contact-form .button:disabled { opacity:.55; cursor:not-allowed; transform:none; }
-.form-status { margin:0; padding:11px 13px; border:1px solid transparent; border-radius:4px; font-size:var(--fs-small); line-height:1.5; }
+.form-status { margin:0; padding:11px 13px; border:1px solid transparent; border-radius:4px; font-size:var(--fs-body); line-height:1.5; }
 .form-status.is-success { color:#c9efe2; background:rgba(81,199,214,.12); border-color:rgba(81,199,214,.4); }
 .form-status.is-error { color:#ffc9bd; background:rgba(214,92,68,.14); border-color:rgba(214,92,68,.4); }
 
@@ -184,11 +190,11 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
 .newsletter-privacy { margin-top:12px;color:var(--color-muted);font-size:var(--fs-micro);line-height:1.5; }
 .newsletter-privacy a { color:inherit;text-decoration:underline;text-underline-offset:2px; }
 .newsletter-privacy a:hover { color:var(--color-ink); }
-.newsletter-status { margin:0; color:var(--color-signal-text); font-size:var(--fs-small); line-height:1.5; }
+.newsletter-status { margin:0; color:var(--color-signal-text); font-size:var(--fs-body); line-height:1.5; }
 .newsletter-status.is-error { color:var(--color-sienna); }
 /* Puente explícito al formulario de consulta: separa la suscripción de la
    consulta para que no se confundan. */
-.newsletter-bridge { font-size:var(--fs-small); color:var(--color-muted); }
+.newsletter-bridge { font-size:var(--fs-body); color:var(--color-muted); }
 .newsletter-bridge a { color:var(--color-signal-text); font-weight:700; text-decoration:underline; }
 /* El iframe debe existir y no usar display:none: algunos navegadores cancelan
    el envío a frames ocultos con display:none. Fuera de pantalla, sin tamaño. */
@@ -263,7 +269,7 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
 .hero-card { background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border:1px solid var(--color-line);border-radius:18px;padding:32px;box-shadow:0 22px 45px -30px rgba(16,28,34,.45);transition:transform .3s ease,box-shadow .3s ease; }
 .hero-card:hover { transform:translateY(-4px);box-shadow:0 26px 50px -28px rgba(16,28,34,.5); }
 .hero-card h3 { font-size:19px;font-weight:600;line-height:1.25;letter-spacing:-.02em;margin-bottom:10px; }
-.hero-card p { color:var(--color-muted);font-size:var(--fs-small);line-height:1.65; }
+.hero-card p { color:var(--color-muted);font-size:var(--fs-body);line-height:1.65; }
 .hero-card-2 { margin-top:48px; }
 .hero-card-3 { grid-column:1 / -1;margin-top:-14px; }
 @media (max-width:1050px) { .hero-inner { grid-template-columns:1fr;gap:40px; } .hero-text { position:static; } }
@@ -278,7 +284,7 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
 .services-timeline { position:relative; z-index:1; padding:var(--section-y) 0; }
 .services-timeline-head { margin-inline:5.5vw; margin-bottom:44px; }
 .services-timeline-head h2 { font-size:clamp(30px,3.6vw,50px); }
-.services-timeline-head .section-intro { width:300px; font-size:var(--fs-small); line-height:1.6; }
+.services-timeline-head .section-intro { width:300px; line-height:1.6; }
 .services-timeline-label { margin-top:14px; font-size:var(--fs-micro); font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--color-signal-text); }
 .services-timeline-progress { position:relative; height:2px; margin:0 5.5vw 26px; border-radius:2px; background:var(--color-line); }
 .services-timeline-progress-fill { position:absolute; inset:0; display:block; border-radius:2px; background:var(--color-signal-text); transform-origin:left center; transition:transform .5s ease; }
@@ -323,7 +329,7 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
   .services-timeline-progress { margin:0 6vw 22px; }
   .services-timeline-card { grid-template-columns:minmax(0,1fr); align-content:center; gap:18px; padding:28px 6vw; }
   .services-timeline-card h3 { font-size:clamp(24px,6vw,32px); }
-  .services-timeline-card p { font-size:var(--fs-small); }
+  /* El texto de la etapa conserva los 16px del escritorio: a 14px no se leía. */
   /* En pantallas angostas los botones van debajo: arriba taparían el texto. */
   .services-timeline-navs { position:static; display:flex; justify-content:center; gap:14px; margin-top:22px; }
   .services-timeline-nav { position:static; transform:none; width:46px; height:46px; }
@@ -341,17 +347,28 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
    de apilamiento acá, se pintaban por encima de las secciones vecinas. */
 .about { position:relative; z-index:1; display:grid; grid-template-columns:40fr 60fr; align-items:start; row-gap:0; column-gap:clamp(40px,6vw,90px); padding:var(--section-y) 5.5vw; }
 .about-kicker-reveal { grid-column:1 / -1; margin-bottom:30px; }
-.about-visual { position:relative; justify-self:center; width:100%; max-width:460px; }
+.about-visual { position:relative; justify-self:center; width:100%; max-width:460px; --about-cycle:5.4s; }
 .about-stage { position:relative; width:100%; max-width:360px; margin-inline:auto; aspect-ratio:4/5; }
 .about-frame { position:absolute; inset:0; margin:0; transform:translate(var(--frame-x, 0%), var(--frame-y, 0%)) scale(var(--frame-s, 1)); transform-origin:center; will-change:transform; }
 .about-frame-inner { position:absolute; inset:0; overflow:hidden; border:1px solid var(--color-line); border-radius:20px; background:var(--color-surface); box-shadow:0 34px 70px -44px rgba(16,28,34,.6); }
 /* Las cartas de atrás llevan tinte para separarse del fondo blanco del sitio. */
 .about-frame:not(:first-child) .about-frame-inner { background:var(--color-signal-soft); }
-/* Capas: `on` entra arriba con fundido y un zoom de 106% a 100%; `prev` se queda
-   visible debajo mientras dura el fundido; el resto queda oculto y agrandado. */
-.about-layer { position:absolute; inset:0; z-index:0; opacity:0; transform:scale(1.06); transition:opacity 1.3s ease-in-out, transform 1.8s cubic-bezier(.22,.8,.24,1); }
-.about-layer.is-on { z-index:2; opacity:1; transform:scale(1); }
-.about-layer.is-prev { z-index:1; opacity:1; transform:scale(1); }
+/* Capas: la rotación es una animación CSS, no un temporizador de React. La home es
+   una sola isla cliente: si el ciclo dependiera de un efecto, no arrancaría hasta
+   que hidrate toda la página y la primera imagen se quedaba quieta varios segundos
+   en una carga fría. Así empieza con el primer pintado.
+   El fundido de entrada termina justo en el borde del turno (100% = 0%), así la
+   capa ya está opaca cuando le toca: al cargar se ve la primera sin esperar, y un
+   clic en un punto cambia la imagen al instante. El `z-index` también va animado
+   para que la que entra quede siempre encima de la que sale. */
+.about-layer { position:absolute; inset:0; z-index:0; opacity:0; transform:scale(1.06); animation:about-layer var(--about-cycle) ease-in-out infinite; animation-delay:var(--about-delay, 0s); }
+@keyframes about-layer {
+  0% { opacity:1; transform:scale(1); z-index:4; }
+  33.33% { opacity:1; transform:scale(1); z-index:3; }
+  33.34% { opacity:0; transform:scale(1); z-index:1; }
+  75.9% { opacity:0; transform:scale(1.06); z-index:4; }
+  100% { opacity:1; transform:scale(1); z-index:4; }
+}
 /* La capa del logo lleva fondo opaco propio: con `contain` la capa no cubre todo
    el marco y la imagen anterior, que queda debajo durante el fundido, asomaría.
    El aire alrededor del logo va en la propia <img> (el `inset:0` de `fill` se
@@ -360,17 +377,34 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
 .about-frame:not(:first-child) .about-layer-logo { background:var(--color-signal-soft); }
 .about-image { object-fit:cover; }
 .about-captions { position:absolute; left:0; right:0; top:calc(100% + 18px); height:64px; pointer-events:none; }
-/* El que sale se apaga en .35s; el que entra espera .4s y sube, así nunca se
-   superponen dos textos en pantalla. */
-.about-caption { position:absolute; inset:0; opacity:0; transform:translateY(8px); transition:opacity .35s ease, transform .35s ease; }
-.about-caption.is-on { opacity:1; transform:translateY(0); transition:opacity .6s ease .4s, transform .6s ease .4s; }
+/* El subtítulo se va .35 s antes de que cambie la foto y el nuevo entra con la
+   imagen ya cambiada: así nunca queda un nombre viejo encima de la foto nueva, ni
+   se superponen dos textos. */
+.about-caption { position:absolute; inset:0; opacity:0; transform:translateY(8px); animation:about-caption var(--about-cycle) ease-in-out infinite; animation-delay:var(--about-delay, 0s); }
+@keyframes about-caption {
+  0% { opacity:0; transform:translateY(8px); }
+  6.5% { opacity:1; transform:translateY(0); }
+  26.9% { opacity:1; transform:translateY(0); }
+  33.33% { opacity:0; transform:translateY(0); }
+  100% { opacity:0; transform:translateY(8px); }
+}
 .about-caption b { display:block; color:var(--color-ink); font-size:var(--fs-body); font-weight:600; letter-spacing:-.01em; }
 .about-caption small { display:block; margin-top:3px; color:var(--color-muted); font-size:var(--fs-small); line-height:1.45; }
 /* `margin-top` deja lugar al subtítulo, que está fuera del flujo del escenario. */
 .about-dots { display:flex; justify-content:center; gap:9px; margin-top:92px; }
-.about-dot { width:10px; height:10px; padding:0; border:0; border-radius:999px; background:var(--color-line); transition:width .3s ease, background .3s ease; }
-.about-dot.is-current { width:28px; background:var(--color-signal); }
+.about-dot { width:10px; height:10px; padding:0; border:0; border-radius:999px; background:var(--color-line); animation:about-dot var(--about-cycle) ease-in-out infinite; animation-delay:var(--about-delay, 0s); }
+@keyframes about-dot {
+  0% { width:28px; background:var(--color-signal); }
+  33.33% { width:28px; background:var(--color-signal); }
+  40% { width:10px; background:var(--color-line); }
+  100% { width:10px; background:var(--color-line); }
+}
 .about-dot:focus-visible { outline:2px solid var(--color-signal); outline-offset:3px; }
+/* Pausa con el mouse encima o con foco de teclado adentro. `:has(:focus-visible)`
+   distingue el foco que deja un clic del mouse: con `:focus-within` el carrusel
+   quedaba congelado después de tocar un punto. */
+.about-visual:hover :is(.about-layer, .about-caption, .about-dot),
+.about-visual:has(:focus-visible) :is(.about-layer, .about-caption, .about-dot) { animation-play-state:paused; }
 .about-content { position:relative; z-index:1; }
 .about-content h2 { font-size:clamp(32px,4.4vw,58px); line-height:1.04; }
 .about-content p:not(.section-kicker):not(.about-label):not(.about-mission-copy) { max-width:34em; margin-top:22px; color:var(--color-muted); font-size:var(--fs-lead); line-height:1.7; }
@@ -388,12 +422,13 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
   .about-dots { margin-top:86px; }
   .about-content p:not(.section-kicker):not(.about-label) { font-size:var(--fs-body); }
 }
-/* Reducir movimiento conserva el fundido: se quitan el zoom y el desplazamiento,
-   nunca la transición de opacidad (si no, el cambio sería instantáneo). */
+/* Reducir movimiento: la regla global apaga las animaciones, pero el carrusel las
+   necesita para seguir girando; se quitan el zoom y el desplazamiento, nunca el
+   fundido de opacidad (si no, el cambio sería instantáneo). */
 @media (prefers-reduced-motion: reduce) {
-  .about-layer { transition:opacity 1.3s ease-in-out !important; transform:none !important; }
-  .about-caption { transition:opacity .35s ease !important; transform:none !important; }
-  .about-caption.is-on { transition:opacity .6s ease .4s !important; }
+  .about-layer, .about-caption, .about-dot { animation-duration:var(--about-cycle) !important; animation-iteration-count:infinite !important; }
+  .about-layer { transform:none !important; }
+  .about-caption { transform:none !important; }
 }
 
 /* --- Riesgos y Seguros: acordeón ---
@@ -446,7 +481,7 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
   .risk-trigger { gap:12px; padding:18px; }
   .risk-body { padding:0 18px 20px; }
   .risk-number { min-width:26px; font-size:18px; }
-  .risk-p, .risk-box, .risk-term { font-size:var(--fs-small); }
+  /* El cuerpo del panel conserva los 16px del escritorio: a 14px no se leía. */
 }
 /* Reducir movimiento: se acortan los tiempos y no rota el chevron, pero el panel
    sigue desplegándose y fundiéndose (nunca `transition:none`). */
@@ -468,15 +503,15 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
 
 /* Páginas legales: reusan la columna de lectura del artículo. El aviso de
    borrador es visible hasta que el cliente carga los datos y aprueba el texto. */
-.draft-note { margin:24px 0 8px;padding:14px 16px;border:1px solid var(--color-line);border-left:3px solid var(--color-signal);background:var(--color-paper);color:var(--muted);font-size:var(--fs-small);line-height:1.6; }
+.draft-note { margin:24px 0 8px;padding:14px 16px;border:1px solid var(--color-line);border-left:3px solid var(--color-signal);background:var(--color-paper);color:var(--muted);font-size:var(--fs-body);line-height:1.6; }
 .legal-ssn { width:min(800px,100% - 12vw);margin:0 auto 40px;display:flex;flex-direction:column;align-items:flex-start;gap:10px; }
 .legal-ssn-logo { display:block;width:auto;height:auto;max-height:72px;object-fit:contain;background:#1e2748;padding:8px 12px;border-radius:6px; }
-.legal-ssn-line { margin:0;color:var(--muted);font-size:var(--fs-small); }
+.legal-ssn-line { margin:0;color:var(--muted);font-size:var(--fs-body); }
 .legal-links { width:min(800px,100% - 12vw);margin:0 auto;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:18px;font-size:var(--fs-small); }
 .legal-links a { color:var(--color-signal-text);text-decoration:underline;text-underline-offset:3px; }
 /* Matrícula en el footer. El logo va sobre una placa clara para que se lea
    igual sobre el fondo oscuro, sea cual sea el archivo que suba el cliente. */
-.footer-main>div:first-child .footer-ssn { display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:14px;font-size:var(--fs-small);color:var(--color-on-dark-muted); }
+.footer-main>div:first-child .footer-ssn { display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:14px;font-size:var(--fs-body);color:var(--color-on-dark-muted); }
 .footer-ssn-logo { width:auto;height:auto;max-height:48px;max-width:250px;object-fit:contain; }
 .privacy-note a { color:inherit;text-decoration:underline;text-underline-offset:2px; }
 .privacy-note a:hover { color:#fff; }
