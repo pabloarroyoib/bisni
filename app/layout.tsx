@@ -45,7 +45,15 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: [{url: '/icon-g-32.png', sizes: '32x32', type: 'image/png'}],
+    // Google pide un favicon cuadrado y recomienda más de 48px: declara varios
+    // tamaños para que elija el mejor, y `app/favicon.ico` cubre el respaldo
+    // histórico que buscan los buscadores y los lectores de feeds.
+    icon: [
+      {url: '/icon-g-32.png', sizes: '32x32', type: 'image/png'},
+      {url: '/icon-g-48.png', sizes: '48x48', type: 'image/png'},
+      {url: '/icon-g-96.png', sizes: '96x96', type: 'image/png'},
+      {url: '/icon-g-192.png', sizes: '192x192', type: 'image/png'},
+    ],
     apple: [{url: '/icon-g-180.png', sizes: '180x180', type: 'image/png'}],
   },
 }
