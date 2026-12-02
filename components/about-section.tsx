@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { PortableText, type PortableTextComponents } from '@portabletext/react'
-import { useRef, type CSSProperties } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { MultilineText } from '@/components/multiline-text'
 import { Reveal } from '@/components/reveal'
 import type { AboutContent } from '@/lib/home-content'
@@ -54,6 +54,34 @@ export function AboutSection({ content }: { content: AboutContent }) {
   const total = slides.length
   const visualRef = useRef<HTMLDivElement>(null)
 
+  // La rotación no arranca hasta que las fotos están: una capa sin imagen es un
+  // marco vacío a mitad del fundido, y en una carga fría o lenta eso se veía como
+  // un carrusel congelado entre dos fotos. Mientras falte alguna, el CSS deja las
+  // animaciones en pausa (`.about-visual` sin `is-ready`), paradas en el primer
+  // pintado: la primera foto opaca, su subtítulo y su punto activo. Una imagen
+  // que falla también cuenta como cargada: nunca queda esperando para siempre.
+  const [ready, setReady] = useState(false)
+  const pendingRef = useRef(new Set(slides.map((_, index) => index)))
+
+  const markLoaded = (index: number) => {
+    if (pendingRef.current.delete(index) && pendingRef.current.size === 0) {
+      setReady(true)
+    }
+  }
+
+  useEffect(() => {
+    const visual = visualRef.current
+    if (!visual) return
+    // Una imagen ya completa (caché del navegador) no dispara `onLoad`: contarla al montar.
+    for (const layer of visual.querySelectorAll<HTMLElement>('.about-layer[data-about-index]')) {
+      const img = layer.querySelector('img')
+      const index = Number(layer.dataset.aboutIndex)
+      if (img?.complete && pendingRef.current.delete(index) && pendingRef.current.size === 0) {
+        setReady(true)
+      }
+    }
+  }, [])
+
   // El ciclo es de 3 posiciones: el schema valida `min/max: 3` y `resolveHomeContent`
   // siempre devuelve tres slides, así que el `--about-cycle` del CSS no se desalinea.
   const cycleMs = total * ROTATION_MS
@@ -85,7 +113,7 @@ export function AboutSection({ content }: { content: AboutContent }) {
         <p className="section-kicker">{content.kicker}</p>
       </Reveal>
 
-      <div className="about-visual" role="group" aria-label="Imágenes de Nosotros" ref={visualRef}>
+      <div className={`about-visual${ready ? ' is-ready' : ''}`} role="group" aria-label="Imágenes de Nosotros" ref={visualRef}>
         <div className="about-stage">
           {FRAMES.map((frame, frameIndex) => {
             const isFront = frameIndex === 0
@@ -114,6 +142,11 @@ export function AboutSection({ content }: { content: AboutContent }) {
                     <div
                       key={`${index}-${slide.src}`}
                       className={`about-layer about-layer-${slide.isLogo ? 'logo' : 'photo'}`}
+                      /* El índice viaja en la capa, no en el `<Image>`: los props
+                         `data-*` no forman parte de la API documentada de next/image
+                         y su render de cliente los descarta mientras el SSR los
+                         escribe en el HTML, lo que rompía la hidratación. */
+                      data-about-index={index}
                       style={
                         {
                           '--about-delay': delayFor((index - frameIndex + total) % total),
@@ -129,6 +162,11 @@ export function AboutSection({ content }: { content: AboutContent }) {
                         /* Las tres del marco frontal se piden ya: la rotación no
                            espera a que el navegador decida cargarlas. */
                         loading={isFront ? 'eager' : 'lazy'}
+                        decoding="async"
+                        /* Cargó o falló: la rotación arranca cuando las tres están
+                           (o se dieron por vencidas), no cuando el CSS quiso. */
+                        onLoad={() => markLoaded(index)}
+                        onError={() => markLoaded(index)}
                         className="about-image"
                         style={slide.isLogo ? { objectFit: 'contain', padding: `${slide.pad ?? 14}%` } : undefined}
                       />

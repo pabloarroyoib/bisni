@@ -400,10 +400,15 @@ h1,h2,h3,p { margin:0; } h1,h2 { font-weight:600; letter-spacing:-.02em; } h1 { 
   100% { width:10px; background:var(--color-line); }
 }
 .about-dot:focus-visible { outline:2px solid var(--color-signal); outline-offset:3px; }
-/* Pausa con el mouse encima o con foco de teclado adentro. `:has(:focus-visible)`
-   distingue el foco que deja un clic del mouse: con `:focus-within` el carrusel
-   quedaba congelado después de tocar un punto. */
-.about-visual:hover :is(.about-layer, .about-caption, .about-dot),
+/* Hasta que cargan las fotos no hay rotación: sin `is-ready`, las animaciones quedan
+   en pausa en el primer pintado (la primera foto opaca y su punto activo, por los
+   desfases negativos). Una capa sin imagen es un marco vacío a mitad del fundido,
+   y en una carga fría o lenta eso se veía como un carrusel congelado entre dos fotos. */
+.about-visual:not(.is-ready) :is(.about-layer, .about-caption, .about-dot) { animation-play-state:paused; }
+/* La pausa por `:hover` se quitó: el puntero podía entrar en medio del fundido y
+   congelar la transición; en táctil, además, el navegador puede dejar `:hover`
+   pegado tras un toque. Solo se conserva la pausa por foco visible para teclado,
+   que permite detener el carrusel de forma deliberada mientras se lee el subtítulo. */
 .about-visual:has(:focus-visible) :is(.about-layer, .about-caption, .about-dot) { animation-play-state:paused; }
 .about-content { position:relative; z-index:1; }
 .about-content h2 { font-size:clamp(32px,4.4vw,58px); line-height:1.04; }
